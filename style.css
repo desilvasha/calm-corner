@@ -1138,6 +1138,15 @@ button { cursor: pointer; background: none; border: none; }
   color: rgba(255, 255, 255, 0.72);
 }
 
+.hw-vat-plus {
+  font-family: var(--font-body);
+  font-size: 0.45em;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  opacity: 0.78;
+  vertical-align: middle;
+}
+
 /* Optional Travel Fee */
 .hw-travel {
   max-width: 780px;

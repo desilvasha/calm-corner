@@ -114,6 +114,8 @@ const translations = {
   "hw.opt120.dur":    { en: "120 minutes", fi: "120 minuuttia" },
   "hw.opt120.name":   { en: "Complete Relaxation & Recovery", fi: "Täydellinen rentoutus ja palautuminen" },
   "hw.opt120.desc":   { en: "A premium wellness experience for complete relaxation and recovery, giving every muscle group unhurried care.", fi: "Ylellinen hyvinvointikokemus täydelliseen rentoutumiseen ja palautumiseen — kiireetöntä huolenpitoa koko keholle." },
+  "hw.vat.plus":      { en: "+ VAT", fi: "+ ALV" },
+  "hw.vat.total":     { en: "incl. VAT 25.5%:", fi: "sis. ALV 25,5 %:" },
   "hw.travel.label":  { en: "Optional Travel Fee", fi: "Matkakulu" },
   "hw.travel.centre": { en: "Tampere city centre", fi: "Tampereen keskusta" },
   "hw.travel.centre.fee": { en: "Included", fi: "Sisältyy hintaan" },
